@@ -1,0 +1,41 @@
+{
+  "$schema": "https://nexus-os.dev/schemas/manifest-v2.json",
+  "manifestSchemaVersion": 2,
+  "id": "ghost_protocol",
+  "slug": "ghost-protocol",
+  "name": "Ghost Protocol",
+  "version": "1.0.0",
+  "author": "Nexus Corp",
+  "description": "Secure messaging workspace packaged as a standalone VibeOS Store app.",
+  "category": "COMMUNICATION",
+  "tags": [
+    "messaging",
+    "p2p",
+    "secure"
+  ],
+  "permissions": [
+    "NETWORK",
+    "SYSTEM_CONTROL",
+    "NOTIFICATIONS",
+    "FILESYSTEM_READ",
+    "FILESYSTEM_WRITE"
+  ],
+  "runtime": "WEB",
+  "encapsulation": "bundle",
+  "entryPoint": {
+    "artifactPath": "artifacts/index.html"
+  },
+  "distribution": {
+    "channels": [
+      "alpha",
+      "beta",
+      "rc",
+      "stable"
+    ],
+    "editions": [
+      "consumer",
+      "police"
+    ],
+    "downloadUrl": "https://raw.githubusercontent.com/brasalabs6/vibeos-package-registry/main/packages/ghost-protocol/1.0.0/download"
+  }
+}

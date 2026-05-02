@@ -1,0 +1,36 @@
+{
+  "$schema": "https://nexus-os.dev/schemas/manifest-v2.json",
+  "manifestSchemaVersion": 2,
+  "id": "retro_stream",
+  "slug": "retro-stream",
+  "name": "Retro Stream",
+  "version": "2.1.4",
+  "author": "Nexus Corp",
+  "description": "Retro matrix visualization packaged as a standalone VibeOS Store app.",
+  "category": "GAME",
+  "tags": [
+    "retro",
+    "visualizer",
+    "matrix"
+  ],
+  "permissions": [
+    "NOTIFICATIONS"
+  ],
+  "runtime": "WEB",
+  "encapsulation": "bundle",
+  "entryPoint": {
+    "artifactPath": "artifacts/index.html"
+  },
+  "distribution": {
+    "channels": [
+      "alpha",
+      "beta",
+      "rc",
+      "stable"
+    ],
+    "editions": [
+      "consumer"
+    ],
+    "downloadUrl": "https://raw.githubusercontent.com/brasalabs6/vibeos-package-registry/main/packages/retro-stream/2.1.4/download"
+  }
+}

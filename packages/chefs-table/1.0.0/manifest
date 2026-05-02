@@ -1,0 +1,41 @@
+{
+  "$schema": "https://nexus-os.dev/schemas/manifest-v2.json",
+  "manifestSchemaVersion": 2,
+  "id": "chefs_table",
+  "slug": "chefs-table",
+  "name": "Chef's Table",
+  "version": "1.0.0",
+  "author": "Nexus Corp",
+  "description": "Recipe and cooking assistant packaged as a standalone VibeOS Store app.",
+  "category": "LIFESTYLE",
+  "tags": [
+    "recipes",
+    "cooking",
+    "assistant"
+  ],
+  "permissions": [
+    "FILESYSTEM_READ",
+    "FILESYSTEM_WRITE",
+    "NETWORK",
+    "NOTIFICATIONS",
+    "AUDIO"
+  ],
+  "runtime": "WEB",
+  "encapsulation": "bundle",
+  "entryPoint": {
+    "artifactPath": "artifacts/index.html"
+  },
+  "distribution": {
+    "channels": [
+      "alpha",
+      "beta",
+      "rc",
+      "stable"
+    ],
+    "editions": [
+      "consumer",
+      "police"
+    ],
+    "downloadUrl": "https://raw.githubusercontent.com/brasalabs6/vibeos-package-registry/main/packages/chefs-table/1.0.0/download"
+  }
+}

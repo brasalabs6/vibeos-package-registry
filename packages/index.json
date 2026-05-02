@@ -1,0 +1,42 @@
+[
+  {
+    "id": "chefs_table",
+    "slug": "chefs-table",
+    "name": "Chef's Table",
+    "version": "1.0.0",
+    "description": "Recipe and cooking assistant packaged as a standalone VibeOS Store app.",
+    "category": "LIFESTYLE"
+  },
+  {
+    "id": "ghost_protocol",
+    "slug": "ghost-protocol",
+    "name": "Ghost Protocol",
+    "version": "1.0.0",
+    "description": "Secure messaging workspace packaged as a standalone VibeOS Store app.",
+    "category": "COMMUNICATION"
+  },
+  {
+    "id": "neon_snake",
+    "slug": "neon-snake",
+    "name": "Neon Snake",
+    "version": "1.0.0",
+    "description": "Cybernetic snake game packaged as a standalone VibeOS Store app.",
+    "category": "GAME"
+  },
+  {
+    "id": "retro_stream",
+    "slug": "retro-stream",
+    "name": "Retro Stream",
+    "version": "2.1.4",
+    "description": "Retro matrix visualization packaged as a standalone VibeOS Store app.",
+    "category": "GAME"
+  },
+  {
+    "id": "signal_tuner",
+    "slug": "signal-tuner",
+    "name": "Signal Tuner",
+    "version": "1.0.0",
+    "description": "Headless network signal monitor packaged as a standalone VibeOS Store app.",
+    "category": "UTILITY"
+  }
+]

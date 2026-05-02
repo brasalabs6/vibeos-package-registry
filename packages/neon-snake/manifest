@@ -1,0 +1,38 @@
+{
+  "$schema": "https://nexus-os.dev/schemas/manifest-v2.json",
+  "manifestSchemaVersion": 2,
+  "id": "neon_snake",
+  "slug": "neon-snake",
+  "name": "Neon Snake",
+  "version": "1.0.0",
+  "author": "Nexus Corp",
+  "description": "Cybernetic snake game packaged as a standalone VibeOS Store app.",
+  "category": "GAME",
+  "tags": [
+    "game",
+    "arcade",
+    "snake"
+  ],
+  "permissions": [
+    "AUDIO",
+    "FILESYSTEM_READ",
+    "FILESYSTEM_WRITE"
+  ],
+  "runtime": "WEB",
+  "encapsulation": "bundle",
+  "entryPoint": {
+    "artifactPath": "artifacts/index.html"
+  },
+  "distribution": {
+    "channels": [
+      "alpha",
+      "beta",
+      "rc",
+      "stable"
+    ],
+    "editions": [
+      "consumer"
+    ],
+    "downloadUrl": "https://raw.githubusercontent.com/brasalabs6/vibeos-package-registry/main/packages/neon-snake/1.0.0/download"
+  }
+}

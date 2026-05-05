@@ -11,3 +11,10 @@ Catalog URL:
 ```text
 https://raw.githubusercontent.com/brasalabs6/vibeos-package-registry/main/packages/manifests.json
 ```
+
+## Repository Docs
+
+- `README.md`
+- `SPECs.md`
+- `MIGRATION.md`
+- `TODO.md`
